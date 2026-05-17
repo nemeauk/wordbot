@@ -1,0 +1,13 @@
+{
+  "name": "wordbot",
+  "version": "1.0.0",
+  "description": "Discord bot for word filtering and user timeout",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  }
+}
